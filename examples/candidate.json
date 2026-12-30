@@ -1,0 +1,8 @@
+[
+  {"id":"v1-format", "output":"JSON", "usage":{"inputTokens":20, "outputTokens":1}},
+  {"id":"v2-format", "output":"JSON", "usage":{"inputTokens":20, "outputTokens":1}},
+  {"id":"v1-destination", "output":"notes.md", "usage":{"inputTokens":23, "outputTokens":3}},
+  {"id":"v2-destination", "output":"standard output", "usage":{"inputTokens":23, "outputTokens":2}},
+  {"id":"v1-tags", "output":"1", "usage":{"inputTokens":22, "outputTokens":1}},
+  {"id":"v2-images", "output":"--images", "usage":{"inputTokens":19, "outputTokens":2}}
+]

@@ -17,6 +17,7 @@
   },
   "include": [
     "src/**/*.ts",
-    "examples/**/*.ts"
+    "examples/**/*.ts",
+    "compare.ts"
   ]
 }

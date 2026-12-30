@@ -6,7 +6,17 @@ The candidate in this example fixes the image flag for Leafnote v2 but gives v1 
 
 The bundled demo replays **two fictional models** on six short questions. The answers, token counts and prices are hand-written teaching fixtures. The timer measures local replay work. No live model is called.
 
-## Run it locally
+## Compare your own results
+
+[Bring three JSON arrays](docs/compare.md) or run this comparison from the repository root with Node.js 24.12+. No installation is needed.
+
+```sh
+node compare.ts examples/retrieval.json
+```
+
+This file comes from [two retrieval policies](https://github.com/gjmhandsome/rag-engineering/tree/main/experiments/holdout) running on the same twelve questions. Both score **6/12**. A stricter rule fixes three unsupported responses but loses three correct citations. Add `--check` to fail on those regressions or `--json` to get IDs and statuses without printing the prompts and answers.
+
+## Run the six-question teaching example
 
 Use Node.js 24.12+ with native TypeScript support. The demo needs no packages, credentials or network connection after checkout.
 
